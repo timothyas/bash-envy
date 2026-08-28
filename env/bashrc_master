@@ -34,7 +34,7 @@ elif [ "$USER" == "timsmith" ] ; then
 # -------------------------------------------------------------
 # Nansen
 # -------------------------------------------------------------
-elif [[ "$HOSTNAME" == "Bucharest.local" || "$HOSTNAME" == *"nersc"*  || "$HOSTNAME" == "Mac.lan" ]] ; then
+elif [[ "$HOSTNAME" == "Bucharest.local" || "$HOSTNAME" == *"nersc"*  || "$HOSTNAME" == "Mac"*".lan" ]] ; then
 
     export nickname="bucharest"
     export work_type="nansen"
