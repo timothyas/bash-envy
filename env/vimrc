@@ -14,6 +14,7 @@ set expandtab
 set incsearch "" incremental search
 set bg=light
 set hlsearch "" highlight what I've searched for
+set encoding=utf-8
 
 filetype plugin indent on
 
